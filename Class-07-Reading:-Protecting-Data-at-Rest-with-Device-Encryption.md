@@ -8,3 +8,9 @@
 * for data at rest, you can: 
   1. encrypt files prior to storing them
   2. encrypt the storage drive itself
+
+* best practices for protecting data in transit:
+  * implement robust security controls to keep threats off the network
+  * be practice--not reactive--in your approach.
+  * utilize software that prompts, blocks, and automates.
+  * create policies for systemically categorizing and classifying all company data, no matter where it resides
