@@ -25,3 +25,4 @@ Security Limitations of Public Key Infrastructure
 
 https://www.youtube.com/watch?v=3yuad7_bszE
 * good video about PKI
+* digital certificates have the X.509 format
