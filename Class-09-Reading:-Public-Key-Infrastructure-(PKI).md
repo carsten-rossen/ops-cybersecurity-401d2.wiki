@@ -17,3 +17,5 @@ Common Uses of Certificates
 * Email signing and encryption
 
 Security Limitations of Public Key Infrastructure
+* any CA can sign a certificate for any entity
+  * only limited trust should be placed on certificates from public certificate authorities
