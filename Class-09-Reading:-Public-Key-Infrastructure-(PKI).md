@@ -1,3 +1,5 @@
+https://www.ssh.com/academy/pki
+
 PKI: Public Key Infrastructure
 * for authenticating users and devices in the digital world
 * relies on digital signature technology
@@ -19,3 +21,7 @@ Common Uses of Certificates
 Security Limitations of Public Key Infrastructure
 * any CA can sign a certificate for any entity
   * only limited trust should be placed on certificates from public certificate authorities
+
+
+https://www.youtube.com/watch?v=3yuad7_bszE
+* good video about PKI
