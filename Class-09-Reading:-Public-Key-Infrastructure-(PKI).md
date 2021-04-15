@@ -10,6 +10,7 @@ Entity: User or device that has a key
 
 CA: Certificate Authority
 * trusted party signing the document associating the key with the device
+* CAs are hierarchical
 
 Common Uses of Certificates
 * Secure Web Sites - HTTPS
