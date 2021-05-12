@@ -25,3 +25,8 @@ Clearing logs
   * shred
 
 Modifying logs
+* this is as easy as modifying a text file
+* you just need to know where the logs are
+  * if the logs are difficult to find, the hacker may spend time looking for them, which in turn creates more logs and makes it harder for them to cover their tracks
+
+Deleting commands
