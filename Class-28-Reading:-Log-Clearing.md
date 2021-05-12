@@ -15,3 +15,13 @@ Disable auditing
   * disables logging
   * shows the level of logging that is set on a computer
 * hackers like to only modify the logs that would have captured their activity
+
+Clearing logs
+* top methods for Windows:
+  * clearlogs.exe
+  * meterpreter
+  * Windows Event Viewer
+* top methods for Linux:
+  * shred
+
+Modifying logs
