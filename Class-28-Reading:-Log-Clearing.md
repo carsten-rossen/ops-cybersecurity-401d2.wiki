@@ -30,3 +30,4 @@ Modifying logs
   * if the logs are difficult to find, the hacker may spend time looking for them, which in turn creates more logs and makes it harder for them to cover their tracks
 
 Deleting commands
+* bash commands are found in ~/.bash_history
