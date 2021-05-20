@@ -25,3 +25,29 @@ Now let's get to the job titles:
 * computer forensics investigator or examiner
 * computer forensics technician
   * technical work of forensics systems
+
+Cyber forensic job responsibilities.
+There are six stages of computer forensics examination:
+1. readiness
+1. evaluation
+1. collection
+1. analysis
+1. presentation: present a summary of the findings and provide strategies to companies to bolster security
+1. review
+
+Common duties of a cyber forensics expert:
+* conduct data breach investigations
+* recover and examine data from computers or electronics
+* identify additional systems or networks that may have been compromised
+* compile evidence for legal cases
+* draft tech reports and prepare evidence for trial
+
+Computer forensic toolkit:
+* EnCase
+* SANS SIFT
+* ProDiscover Forensic
+* Volatility Framework
+* The Sleuth Kit (+Autopsy)
+* CAINE
+* Xplico
+* X-Ways Forensics
