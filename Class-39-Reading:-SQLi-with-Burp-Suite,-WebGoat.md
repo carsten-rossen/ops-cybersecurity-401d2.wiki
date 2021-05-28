@@ -1,0 +1,1 @@
+https://www.varonis.com/blog/sql-injection-identification-and-prevention-part-1/
