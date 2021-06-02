@@ -23,3 +23,10 @@ Analysis
 * specific vulnerabilities that were exploited
 * sensitive data that was accessed
 * amount of time the pen tester was able to remain in the system undetected
+
+Pen testing methods:
+* external testing: target visible assets (like company website)
+* internal testing: simulating an attack by a malicious insider
+* blind testing: tester is only given the name of the enterprise that's being targeted
+* double-blind testing: security personnel have no prior knowledge of the attack
+* targeted testing: tester gives sec team real-time feedback
