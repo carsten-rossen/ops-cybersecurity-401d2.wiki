@@ -16,3 +16,11 @@ Mimikatz techniques:
 * pass-the-cache
 
 Mimikatz is downloadable via GitHub.
+
+Mimikatz runs in the console.
+* needs to run as admin to function completely
+
+Mimikatz has modules that let you do other things, like:
+* crypto module: lets you list and export certificates and their private keys
+* kerberos module: extract and manipulate Kerberos tickets
+* service module: start, stop, disable, etc Windows services
